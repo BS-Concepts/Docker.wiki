@@ -6,4 +6,6 @@ aus der [PowerShell Gallery](https://www.powershellgallery.com/packages/navconta
 
 Es bietet eine Reihe an hilfreichen Funktionen, die mit dem Befehl
 "write-navcontainerhelperwelcometext" in der PowerShell-Konsole abgerufen werden können.
+![](https://github.com/BS-Concepts/Docker/blob/master/ContainerHelper%201.png)
+![](https://github.com/BS-Concepts/Docker/blob/master/ContainerHelper%202.png)
 Die Funktionen und ihre möglichen Parameter kann man auch im entsprechenden [GitHub-Repository](https://github.com/Microsoft/navcontainerhelper) finden.
