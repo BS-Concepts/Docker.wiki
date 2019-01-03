@@ -65,3 +65,4 @@ Eine Verbindung mit dem SQL-Server ist mit den in Schritt 9 angegebenen Daten m�
 
 Ebenso der Zugriff mit VS-Code zum Erstellen eigener Extensions.
 Hierfür muss nur die launch.json-Datei des AL-Projektes mit den entsprechenden Daten aus Schritt 9 bearbeitet werden.
+Auch die Datei (.vsix) für die AL-Languageextension in VS-Code wird mitgeliefert.
