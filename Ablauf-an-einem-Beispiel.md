@@ -52,3 +52,15 @@ Ausgabe der Verbindungsdaten zum Container
 **Schritt 10:**
 Erstellen der mit dem Parameter "shortcuts" geforderten Verknüpfungen auf dem Desktop
 ![](https://github.com/BS-Concepts/Docker/blob/master/Ablauf%2010.png)
+
+# Ergebnis:
+Nun ist der Container erstellt und wir können mit ihm Arbeiten.
+So können wir mit den auf dem Desktop erstellten Shortcuts
+![](https://github.com/BS-Concepts/Docker/blob/master/Shortcuts.png)
+
+auf den Windows- oder Web-Client zugreifen, eine Eingabekonsole innerhalb des Containers öffnen oder die CSide-Entwicklungsumgebung öffnen.
+
+Eine Verbindung mit dem SQL-Server ist mit den in Schritt 9 angegebenen Daten möglich.
+
+Ebenso der Zugriff mit VS-Code zum Erstellen eigener Extensions.
+Hierfür muss nur die launch.json-Datei des AL-Projektes mit den entsprechenden Daten aus Schritt 9 bearbeitet werden.
