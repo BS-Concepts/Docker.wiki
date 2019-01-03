@@ -19,6 +19,7 @@ Ausgabe der Versionsnummer des Hosts, des Docker Clients und des Docker Servers.
 
 **Schritt 2:**
 Die Verfügbarkeit des im Parameter "imageName" angegebenen Images überprüfen und falls dieses noch nicht lokal vorhanden ist dieses aus dem entsprechenden Repository auf DockerHub beziehen.
+
 ![](https://github.com/BS-Concepts/Docker/blob/master/Ablauf%202.png)
 
 **Schritt 3:**
@@ -40,6 +41,7 @@ Starten des lokalen SQL-Servers und des Internet Information Servers.
 
 **Schritt 7:**
 Kopieren der Dateien in den Container.
+
 ![](https://github.com/BS-Concepts/Docker/blob/master/Ablauf%207.png)
 
 **Schritt 8:**
@@ -52,11 +54,13 @@ Ausgabe der Verbindungsdaten zum Container
 
 **Schritt 10:**
 Erstellen der mit dem Parameter "shortcuts" geforderten Verknüpfungen auf dem Desktop
+
 ![](https://github.com/BS-Concepts/Docker/blob/master/Ablauf%2010.png)
 
 # Ergebnis:
 Nun ist der Container erstellt und wir können mit ihm Arbeiten.
 So können wir mit den auf dem Desktop erstellten Shortcuts
+
 ![](https://github.com/BS-Concepts/Docker/blob/master/Container-Shortcuts.png)
 
 auf den Windows- oder Web-Client zugreifen, eine Eingabekonsole innerhalb des Containers öffnen oder die CSide-Entwicklungsumgebung öffnen.
