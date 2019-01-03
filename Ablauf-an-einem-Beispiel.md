@@ -70,6 +70,9 @@ Mit den in Schritt 9 ausgegebenen Daten ist eine Verbindung mit dem SQL-Server s
 ![](https://github.com/BS-Concepts/Docker/blob/master/Ablauf%209.png)
 
 **Zugriff auf den SQL-Server**
+Hierfür muss in dem Feld Servername der DNS Name des Containers angegeben werden.
+
+![](https://github.com/BS-Concepts/Docker/blob/master/SQL-Server.png)
 
 **Zugriff mit VS-Code zum Erstellen eigener Extensions**
 Hierfür muss nur die launch.json-Datei des AL-Projektes mit den entsprechenden Daten aus Schritt 9 bearbeitet werden. Hier müssen bei "server" und "serverInstance" die Daten aus den Zeilen "Dev. Server" und "Dev. ServerInstance" aus Schritt 9 angegeben werden.
