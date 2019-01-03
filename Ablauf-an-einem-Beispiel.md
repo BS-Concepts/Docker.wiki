@@ -11,6 +11,7 @@ Der NavContainerHelper-Aufruf in der PowerShell-Konsole kann dann wie folgt auss
 Dieser führt nun einige Schritte durch:
 
 Zu Beginn wird der Windowsbenutzername und das Passwort abgefragt, welche dann als Benutzer und Passwort für den Container übernommen werden.
+![](https://github.com/BS-Concepts/Docker/blob/master/Anmeldeaufforderung.png)
 
 **Schritt 1:**
 Ausgabe der Versionsnummer des Hosts, des Docker Clients und des Docker Servers.
