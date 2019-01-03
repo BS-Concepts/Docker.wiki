@@ -61,8 +61,13 @@ So können wir mit den auf dem Desktop erstellten Shortcuts
 
 auf den Windows- oder Web-Client zugreifen, eine Eingabekonsole innerhalb des Containers öffnen oder die CSide-Entwicklungsumgebung öffnen.
 
-Eine Verbindung mit dem SQL-Server ist mit den in Schritt 9 angegebenen Daten möglich.
+Mit den in Schritt 9 ausgegebenen Daten ist eine Verbindung mit dem SQL-Server sowie mit VS-Code möglich.
+Wobei 
+![](https://github.com/BS-Concepts/Docker/blob/master/Ablauf%209.png)
 
-Ebenso der Zugriff mit VS-Code zum Erstellen eigener Extensions.
+Zugriff auf den SQL-Server
+
+Zugriff mit VS-Code zum Erstellen eigener Extensions.
 Hierfür muss nur die launch.json-Datei des AL-Projektes mit den entsprechenden Daten aus Schritt 9 bearbeitet werden.
+![](https://github.com/BS-Concepts/Docker/blob/master/launch.json-Datei.png)
 Auch die Datei (.vsix) für die AL-Languageextension in VS-Code wird mitgeliefert.
