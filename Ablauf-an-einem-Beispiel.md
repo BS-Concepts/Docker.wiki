@@ -57,7 +57,7 @@ Erstellen der mit dem Parameter "shortcuts" geforderten Verknüpfungen auf dem D
 # Ergebnis:
 Nun ist der Container erstellt und wir können mit ihm Arbeiten.
 So können wir mit den auf dem Desktop erstellten Shortcuts
-![](https://github.com/BS-Concepts/Docker/blob/master/Shortcuts.png)
+![](https://github.com/BS-Concepts/Docker/blob/master/Container-Shortcuts.png)
 
 auf den Windows- oder Web-Client zugreifen, eine Eingabekonsole innerhalb des Containers öffnen oder die CSide-Entwicklungsumgebung öffnen.
 
