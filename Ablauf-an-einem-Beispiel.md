@@ -62,6 +62,7 @@ So können wir mit den auf dem Desktop erstellten Shortcuts
 auf den Windows- oder Web-Client zugreifen, eine Eingabekonsole innerhalb des Containers öffnen oder die CSide-Entwicklungsumgebung öffnen.
 
 Mit den in Schritt 9 ausgegebenen Daten ist eine Verbindung mit dem SQL-Server sowie mit VS-Code möglich.
+
 ![](https://github.com/BS-Concepts/Docker/blob/master/Ablauf%209.png)
 
 **Zugriff auf den SQL-Server**
