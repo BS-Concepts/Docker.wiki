@@ -1,7 +1,7 @@
 Dies ist ein PowerShell-Modul welches die Arbeit mit den NAV-Containern vereinfacht.
 
 Die Installation dieses Moduls geschieht über den Befehl
-"install-module navcontainerhelper -force" 
+`install-module navcontainerhelper -force`
 aus der [PowerShell Gallery](https://www.powershellgallery.com/packages/navcontainerhelper/0.4.2.6).
 
 Dafür müssen wir die PowerShell-Konsole als Administrator ausführen und falls nicht schon geschehen die PowerShell-Ausführungsrichtlinien anpassen und den NuGet Provider installieren.
