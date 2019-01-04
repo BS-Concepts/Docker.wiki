@@ -10,7 +10,7 @@ Dafür müssen wir die PowerShell-Konsole als Administrator ausführen und falls
 ***
 
 ### PowerShell-Ausführungsrichtlinien
-Die Ausführungsrichtlinien werden durch den Befehl `set-excutionpolicy -executionpolicy remotesigned` angepasst.
+Die Ausführungsrichtlinien werden durch den Befehl `set-executionpolicy remotesigned` angepasst.
 Weitere Informationen hierzu unter folgendem [Link](https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.security/set-executionpolicy?view=powershell-6)
 
 ### NuGet Provider
