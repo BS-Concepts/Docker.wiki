@@ -19,6 +19,7 @@ Der NuGet Provider wird durch den Befehl `Install-PackageProvider -Name NuGet -M
 Weitere Informationen hierzu unter folgendem [Link](https://docs.microsoft.com/en-us/powershell/module/packagemanagement/install-packageprovider?view=powershell-6)
 ***
 Es bietet eine Reihe an hilfreichen Funktionen, die mit dem Befehl
+
 `write-navcontainerhelperwelcometext` in der PowerShell-Konsole abgerufen werden können.
 ![](https://github.com/BS-Concepts/Docker/blob/master/ContainerHelper%201.png)
 ![](https://github.com/BS-Concepts/Docker/blob/master/ContainerHelper%202.png)
