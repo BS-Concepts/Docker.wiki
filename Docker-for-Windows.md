@@ -3,6 +3,8 @@ Zum Herunterladen muss man sich zunächst auf der Seite anmelden.
 
 Hinweis:
 Für die Nutzung von Containern unter Windows 10 muss HyperV aktiviert sein.
+Docker bietet dies während der Installation an.
+Weitere Infos in den [Docker Docs](https://docs.docker.com/docker-for-windows/troubleshoot/#virtualization)
 
 Nach der Installation ist noch zu kontrollieren ob Docker auf Windows oder Linux Container eingestellt ist und dieses auf Windows-Container umzustellen, da diese für dieses Projekt verwendet werden.
 
