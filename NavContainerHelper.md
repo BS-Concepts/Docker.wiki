@@ -7,7 +7,7 @@ aus der [PowerShell Gallery](https://www.powershellgallery.com/packages/navconta
 Dafür müssen wir die PowerShell-Konsole als Administrator ausführen und falls nicht schon geschehen die PowerShell-Ausführungsrichtlinien anpassen und den NuGet Provider installieren.
 
 ### PowerShell-Ausführungsrichtlinien
-diese werden durch den Befehl ´set-excutionpolicy remotesigned´ angepasst.
+diese werden durch den Befehl `set-excutionpolicy remotesigned` angepasst.
 Weitere Informationen hierzu unter folgendem [Link](https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.security/set-executionpolicy?view=powershell-6)
 
 Es bietet eine Reihe an hilfreichen Funktionen, die mit dem Befehl
