@@ -5,7 +5,7 @@ Die Installation dieses Moduls geschieht über den Befehl
 `install-module navcontainerhelper -force`
 aus der [PowerShell Gallery](https://www.powershellgallery.com/packages/navcontainerhelper/0.4.2.6).
 
-Dafür müssen wir die PowerShell-Konsole als Administrator ausführen und falls nicht schon geschehen die PowerShell-Ausführungsrichtlinien anpassen und den NuGet Provider installieren.
+Für die Ausführung des Moduls müssen wir die PowerShell-Konsole als Administrator ausführen und falls nicht schon geschehen die PowerShell-Ausführungsrichtlinien anpassen und den NuGet Provider installieren.
 
 ***
 
