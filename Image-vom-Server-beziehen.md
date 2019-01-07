@@ -7,6 +7,6 @@ Hinweis: Das Dockerimage ist in Form einer .tar-Datei hinterlegt.
 
 ***
 
-docker Container in einem Image abspeichern und dieses als .tar exportieren
+Image abspeichern und dieses als .tar exportieren
 
 `docker save -o <Speicherpfad> <Imagename>`
