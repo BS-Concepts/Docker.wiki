@@ -5,7 +5,7 @@ Hinweis: Das Dockerimage ist in Form einer .tar-Datei hinterlegt.
 
 `docker load -i <Imagepfad>`
 
-
+***
 
 docker Container in einem Image abspeichern und dieses als .tar exportieren
 
