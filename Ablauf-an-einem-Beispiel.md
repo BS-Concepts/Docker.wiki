@@ -31,7 +31,7 @@ Die Verfügbarkeit des im Parameter "imageName" angegebenen Images überprüfen 
 ![](https://github.com/BS-Concepts/Docker/blob/master/Ablauf%203.png)
 
 **Schritt 4:**
-Durch den Parameter "UseBestContainerOS" sucht die Funktion ein Betreibssystem für den Container, das am Besten mit dem Betriebsystem des Hosts harmoniert. Wenn ein Image mit solch einem Betriebsystem gefunden wurde wird nun dieses verwendet.
+Durch den Parameter "UseBestContainerOS" sucht die Funktion ein Betreibssystem für den Container, das am Besten mit dem Betriebsystem des Hosts harmoniert. Wenn ein Image mit so einem Betriebsystem gefunden wurde wird nun dieses verwendet.
 ![](https://github.com/BS-Concepts/Docker/blob/master/Ablauf%204.png)
 
 **Schritt 5:**
