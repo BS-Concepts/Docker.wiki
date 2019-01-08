@@ -7,8 +7,11 @@ Hierbei handelt es sich um folgende Images:
 Diese müssen dann über den Befehl 
 
 `docker load -i c:\images\businesscentral-onprem-1312594000-ltsc2016.tar`
+
 und
+
 `docker load -i c:\images\Dynamics-nav-generic-1803.tar`
+
 in Docker geladen werden.
 
 Für das Beispiel nehmen wir das ["Business Central"-Image](https://hub.docker.com/r/microsoft/bconprem) als OnPremise Version und spezifizieren dieses durch das Tag
