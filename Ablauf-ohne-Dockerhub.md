@@ -1,6 +1,7 @@
 Nach Abschluss der Vorbereitungen müssen die Images vom Server (BSCNAS\NAVonDocker) auf dem Rechner abgelegt werden. (Zum Beispiel im Verzeichnis c:\Images)
 
-Hierbei handelt es sich um folgende Images
+Hierbei handelt es sich um folgende Images:
+
 ![](https://github.com/BS-Concepts/Docker/blob/master/images%20als%20tar.png)
 
 Diese müssen dann über den Befehl 
