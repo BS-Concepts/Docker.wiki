@@ -9,3 +9,6 @@ Windows PowerShell sollte stets als Administrator ausgeführt werden.
 
 # execution-policy
 Zum Ausführen des NavContainerHelpers muss die execution-policy in PowerShell auf "remotesigned" gesetzt werden.
+
+# Image-Größe
+Die Docker-Images für NAV sind bis zu 18 Gb groß. Dies muss beim herunterladen beachtet werden.
