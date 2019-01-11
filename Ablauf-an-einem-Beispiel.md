@@ -70,7 +70,7 @@ auf den Windows- oder Web-Client zugreifen, eine Eingabekonsole innerhalb des Co
 
 Mit den in Schritt 9 ausgegebenen Daten ist eine Verbindung mit dem SQL-Server sowie mit VS-Code möglich.
 
-![](https://github.com/BS-Concepts/Docker/blob/master/Ablauf%209.png)
+![](https://github.com/BS-Concepts/Docker/blob/master/Bilder/Ablauf_Schritt9.png)
 
 **Zugriff auf den SQL-Server**
 Hierfür muss in dem Feld Servername der DNS Name des Containers angegeben werden.
