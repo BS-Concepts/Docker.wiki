@@ -18,7 +18,7 @@ Zu Beginn wird der Windowsbenutzername und das Passwort abgefragt, welche dann a
 
 **Schritt 1:**
 Ausgabe der Versionsnummer des Hosts, des Docker Clients und des Docker Servers.
-![](https://github.com/BS-Concepts/Docker/blob/master/Ablauf%201.png)
+![](https://github.com/BS-Concepts/Docker/blob/master/Bilder/Ablauf_Schritt1.png)
 
 **Schritt 2:**
 Die Verfügbarkeit des im Parameter "imageName" angegebenen Images überprüfen und falls dieses noch nicht lokal vorhanden ist dieses aus dem entsprechenden Repository auf DockerHub beziehen.
@@ -36,29 +36,29 @@ Durch den Parameter "UseBestContainerOS" sucht die Funktion ein Betreibssystem f
 
 **Schritt 5:**
 Erstellen des Containers und Installation der benötigten Komponenten.
-![](https://github.com/BS-Concepts/Docker/blob/master/Ablauf%205.png)
+![](https://github.com/BS-Concepts/Docker/blob/master/Bilder/Ablauf_Schritt5.png)
 
 **Schritt 6:**
 Starten des lokalen SQL-Servers und des Internet Information Servers.
-![](https://github.com/BS-Concepts/Docker/blob/master/Ablauf%206.png)
+![](https://github.com/BS-Concepts/Docker/blob/master/Bilder/Ablauf_Schritt6.png)
 
 **Schritt 7:**
 Kopieren der Dateien in den Container.
 
-![](https://github.com/BS-Concepts/Docker/blob/master/Ablauf%207.png)
+![](https://github.com/BS-Concepts/Docker/blob/master/Bilder/Ablauf_Schritt7.png)
 
 **Schritt 8:**
 Einrichtung der Anwendung aufgrund der in den Skripten hinterlegten Informationen.
-![](https://github.com/BS-Concepts/Docker/blob/master/Ablauf%208.png)
+![](https://github.com/BS-Concepts/Docker/blob/master/Bilder/Ablauf_Schritt8.png)
 
 **Schritt 9:**
 Ausgabe der Verbindungsdaten zum Container
-![](https://github.com/BS-Concepts/Docker/blob/master/Ablauf%209.png)
+![](https://github.com/BS-Concepts/Docker/blob/master/Bilder/Ablauf_Schritt9.png)
 
 **Schritt 10:**
 Erstellen der mit dem Parameter "shortcuts" geforderten Verknüpfungen auf dem Desktop
 
-![](https://github.com/BS-Concepts/Docker/blob/master/Ablauf%2010.png)
+![](https://github.com/BS-Concepts/Docker/blob/master/Bilder/Ablauf_Schritt10.png)
 
 # Ergebnis:
 Nun ist der Container erstellt und wir können mit ihm Arbeiten.
