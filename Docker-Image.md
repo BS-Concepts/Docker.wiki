@@ -35,3 +35,4 @@ Eingaben für <-ltsc> sind ltsc2016 und ltsc2019 (bei weglassen wird ltsc2016 ve
 ltsc gibt an auf welchem Betriebssystem der Container basieren wird.
 2016 basiert auf Windows Server Core ltsc2016 und 2019 basiert auf Windows Server Core ltsc2019
 
+Weitere Informationen gibt es in folgendem [Blog](https://blogs.msdn.microsoft.com/freddyk/2018/12/05/business-central-build-numbers/)
