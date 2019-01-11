@@ -1,5 +1,5 @@
-Für das Beispiel nehmen wir das ["Business Central"-Image](https://hub.docker.com/r/microsoft/bconprem) als OnPremise Version und spezifizieren dieses durch das Tag
-`:13.1.25940.0`
+Für das Beispiel nehmen wir das ["Business Central"-Image](https://hub.docker.com/r/microsoft/bconprem) als OnPremise Version in der deutschen Ausgabe und spezifizieren dieses durch das Tag
+`:13.1.25940.0-de`
 
 **Hinweis:**
 Sollte das Image nicht lokal vorhanden sein, so wird dieses automatisch aus aus dem angegebenen [Repository auf Docker Hub](https://hub.docker.com/r/microsoft/bconprem) heruntergeladen.
@@ -23,7 +23,7 @@ Ausgabe der Versionsnummer des Hosts, des Docker Clients und des Docker Servers.
 **Schritt 2:**
 Die Verfügbarkeit des im Parameter "imageName" angegebenen Images überprüfen und falls dieses noch nicht lokal vorhanden ist dieses aus dem entsprechenden Repository auf DockerHub beziehen.
 
-![](https://github.com/BS-Concepts/Docker/blob/master/Ablauf%202.png)
+![](https://github.com/BS-Concepts/Docker/blob/master/Bilder/Ablauf_Schritt2.png)
 
 **Schritt 3:**
 Überprüfen ob schon ein Container mit dem durch den Parameter "containerName" festgelegtem Namen existiert, falls ja wird dieser jetzt enfernt.
