@@ -28,7 +28,7 @@ Die Verfügbarkeit des im Parameter "imageName" angegebenen Images überprüfen 
 **Schritt 3:**
 Überprüfen ob schon ein Container mit dem durch den Parameter "containerName" festgelegtem Namen existiert, falls ja wird dieser jetzt enfernt.
 (Es gibt hierfür keine extra Abfrage)
-![](https://github.com/BS-Concepts/Docker/blob/master/Ablauf%203.png)
+![](https://github.com/BS-Concepts/Docker/blob/master/Bilder/Ablau_Schritt3.png)
 
 **Schritt 4:**
 Durch den Parameter "UseBestContainerOS" sucht die Funktion ein Betreibssystem für den Container, das am Besten mit dem Betriebsystem des Hosts harmoniert. Wenn ein Image mit so einem Betriebsystem gefunden wurde wird nun dieses verwendet.
