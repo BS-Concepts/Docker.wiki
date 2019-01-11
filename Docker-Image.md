@@ -6,7 +6,7 @@ Die Imagebenennung erfolgt nach folgendem Muster:
 
 Dynamics NAV Images:
 
-Microsoft/Dynamics-nav:<Version><-cu><-Country>
+microsoft/dynamics-nav:<Version><-cu><-Country>
 
 Gültige Eingaben für <Version> sind 2016, 2017 und 2018
 
@@ -21,3 +21,17 @@ Beispiele:
 * microsoft/dynamics-nav:2018 gibt die aktuelle cu Version von NAV 2018 in der w1 Lokalisation
 * microsoft/dynamics-nav:2016-cu18 gibt die cu18 Version von NAV 2016 in der w1 Lokalisation
 * microsoft/dynamics-nav:2017-de gibt die aktuelle cu Version von NAV 2017 in der deutschen Lokalisation
+
+Business Central Images (Onpremise Variante):
+
+mcr.microsoft.com/businesscentral/onprem:<buildversion><-country><-ltsc>
+
+Informationen zur buildversion
+
+Eingaben für <-country> sind at, au, be, ch, cz, de,... (bei weglassen wird w1 verwendet)
+
+Eingaben für <-ltsc> sind ltsc2016 und ltsc2019 (bei weglassen wird ltsc2016 verwendet)
+
+ltsc gibt an auf welchem Betriebssystem der Container basieren wird.
+2016 basiert auf Windows Server Core ltsc2016 und 2019 basiert auf Windows Server Core ltsc2019
+
