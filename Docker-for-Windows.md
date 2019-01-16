@@ -2,7 +2,7 @@ Docker wird für die Arbeit mit Container verwendet und hat seinen Ursprung im L
 Zum Herunterladen muss man sich zunächst auf der Seite anmelden.
 
 Hinweis:
-Für die Nutzung von Containern unter Windows 10 muss HyperV aktiviert sein (Dies bietet Docker während der Installation an zu tun. Hierfür muss der Rechner neugestartet werden und wenn Hyper-V aktiviert ist, kann Virtual-Box nicht mehr verwendet werden). Zum Abschluss der Installation muss man sich einmal bei Windows abmelden.
+Für die Nutzung von Containern unter Windows 10 Pro muss HyperV aktiviert sein (Dies bietet Docker während der Installation an zu tun. Hierfür muss der Rechner neugestartet werden und wenn Hyper-V aktiviert ist, kann Virtual-Box nicht mehr verwendet werden). Zum Abschluss der Installation muss man sich einmal bei Windows abmelden.
 Docker bietet dies während der Installation an.
 Weitere Infos in den [Docker Docs](https://docs.docker.com/docker-for-windows/troubleshoot/#virtualization)
 
