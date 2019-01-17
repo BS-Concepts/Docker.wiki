@@ -14,10 +14,12 @@ Zum Laden dieser Images in Docker [hier mehr](https://github.com/BS-Concepts/Doc
 Dieser führt nun einige Schritte durch:
 
 Zu Beginn wird der Windowsbenutzername und das Passwort abgefragt, welche dann als Benutzer und Passwort für den Container übernommen werden.
+
 ![](https://github.com/BS-Concepts/Docker/blob/master/Anmeldeaufforderung.png)
 
 **Schritt 1:**
 Ausgabe der Versionsnummer des Hosts, des Docker Clients und des Docker Servers.
+
 ![](https://github.com/BS-Concepts/Docker/blob/master/Bilder/Ablauf_Schritt1.png)
 
 **Schritt 2:**
@@ -28,18 +30,22 @@ Die Verfügbarkeit des im Parameter "imageName" angegebenen Images überprüfen 
 **Schritt 3:**
 Überprüfen ob schon ein Container mit dem durch den Parameter "containerName" festgelegtem Namen existiert, falls ja wird dieser jetzt enfernt.
 (Es gibt hierfür keine extra Abfrage)
+
 ![](https://github.com/BS-Concepts/Docker/blob/master/Bilder/Ablauf_Schritt3.png)
 
 **Schritt 4:**
 Durch den Parameter "UseBestContainerOS" sucht die Funktion ein Betreibssystem für den Container, das am Besten mit dem Betriebsystem des Hosts harmoniert. Wenn ein Image mit so einem Betriebsystem gefunden wurde wird nun dieses verwendet.
+
 ![](https://github.com/BS-Concepts/Docker/blob/master/Ablauf%204.png)
 
 **Schritt 5:**
 Erstellen des Containers und Installation der benötigten Komponenten.
+
 ![](https://github.com/BS-Concepts/Docker/blob/master/Bilder/Ablauf_Schritt5.png)
 
 **Schritt 6:**
 Starten des lokalen SQL-Servers und des Internet Information Servers.
+
 ![](https://github.com/BS-Concepts/Docker/blob/master/Bilder/Ablauf_Schritt6.png)
 
 **Schritt 7:**
@@ -49,10 +55,12 @@ Kopieren der Dateien in den Container.
 
 **Schritt 8:**
 Einrichtung der Anwendung aufgrund der in den Skripten hinterlegten Informationen.
+
 ![](https://github.com/BS-Concepts/Docker/blob/master/Bilder/Ablauf_Schritt8.png)
 
 **Schritt 9:**
 Ausgabe der Verbindungsdaten zum Container
+
 ![](https://github.com/BS-Concepts/Docker/blob/master/Bilder/Ablauf_Schritt9.png)
 
 **Schritt 10:**
