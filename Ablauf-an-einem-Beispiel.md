@@ -9,7 +9,7 @@ Der NavContainerHelper-Aufruf in der PowerShell-Konsole kann dann wie folgt auss
 Für den Fall, dass Images nicht von Docker-Hub runtergeladen werden sollen wurden die im nachfolgenden Befehl verwendeten Images auf dem Datenserver (BSCNAS) im Ordner "NAVonDocker" abgelegt.
 Zum Laden dieser Images in Docker [hier mehr](https://github.com/BS-Concepts/Docker/wiki/Image-vom-Server-beziehen).
 
-`new-navcontainer -accept_eula -containerName BCConAditi -UseBestContainerOS -includeCSide -doNotExportObjectsToText -shortcuts Desktop -imageName mcr.microsoft.com/businesscentral/onprem:13.1.25940.0`
+`new-navcontainer -accept_eula -containerName BCConAditi -UseBestContainerOS -includeCSide -doNotExportObjectsToText -shortcuts Desktop -imageName mcr.microsoft.com/businesscentral/onprem:13.1.25940.0-de`
 
 Dieser führt nun einige Schritte durch:
 
