@@ -34,12 +34,14 @@ ltsc gibt an auf welchem Betriebssystem der Container basieren wird.
 2016 basiert auf Windows Server Core ltsc2016 und 2019 basiert auf Windows Server Core ltsc2019
 ***
 ### Informationen zur buildversion
-Wenn man in Docker Informationen zu einem Image abruft `docker inspect <Image>`, so finden sich im Abschnitt Labels 4 verschiedene Versionszahlen:
+Wenn man in Docker Informationen zu einem Image abruft `docker inspect <Image>`, so finden sich im Abschnitt Labels vier verschiedene Versionszahlen:
+
 "osversion", "tag", "version" und "platform"
-*osversion* beschreibt die Version des Betriebssystems die benutzt wurde um das Image zu erstellen.
-*tag* beschreibt die Version des generischen Images welches dem untersuchten Image zugrunde liegt.
-*Version* beschreibt die Versionsnummer der NAV Anwendung (Im [Beispiel]() wurde diese Nummer verwendet um ein Image zu spezifizieren).
-*platform* beschreibt die Versionsnummer der Platform und weicht von der Versionsnummer der NAV-Anwendung ab. Es kommt vor das die selbe Platformversion für mehrere NAV-Veröffentlichungen verwendet wird.
+
+**osversion** beschreibt die Version des Betriebssystems die benutzt wurde um das Image zu erstellen.
+**tag** beschreibt die Version des generischen Images welches dem untersuchten Image zugrunde liegt.
+**Version** beschreibt die Versionsnummer der NAV Anwendung (Im [Beispiel]() wurde diese Nummer verwendet um ein Image zu spezifizieren).
+**platform** beschreibt die Versionsnummer der Platform und weicht von der Versionsnummer der NAV-Anwendung ab. Es kommt vor das die selbe Platformversion für mehrere NAV-Veröffentlichungen verwendet wird.
 
 
 Erklärung der Verionsnummer (am Beispiel von Business Central):
