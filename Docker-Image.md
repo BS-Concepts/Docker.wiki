@@ -39,15 +39,18 @@ Wenn man in Docker Informationen zu einem Image abruft `docker inspect <Image>`,
 "osversion", "tag", "version" und "platform"
 
 **osversion** beschreibt die Version des Betriebssystems die benutzt wurde um das Image zu erstellen.
+
 **tag** beschreibt die Version des generischen Images welches dem untersuchten Image zugrunde liegt.
-**Version** beschreibt die Versionsnummer der NAV Anwendung (Im [Beispiel]() wurde diese Nummer verwendet um ein Image zu spezifizieren).
+
+**Version** beschreibt die Versionsnummer der NAV Anwendung (Im [Beispiel](https://github.com/BS-Concepts/Docker/wiki/Ablauf-an-einem-Beispiel) wurde diese Nummer verwendet um ein Image zu spezifizieren).
+
 **platform** beschreibt die Versionsnummer der Platform und weicht von der Versionsnummer der NAV-Anwendung ab. Es kommt vor das die selbe Platformversion für mehrere NAV-Veröffentlichungen verwendet wird.
 
 
 Erklärung der Verionsnummer (am Beispiel von Business Central):
 Die Versionsnummer setzt sich zusammen aus <Major release>.<minor release>.<build number>.<Revision>
-Im [Beispiel]() wurde folgende Versionsnummer verwendet `13.1.25940.0` Dies bedeutet also Major release 13 minor release 1 build number 25940 Revision 0
+Im [Beispiel](https://github.com/BS-Concepts/Docker/wiki/Ablauf-an-einem-Beispiel) wurde folgende Versionsnummer verwendet `13.1.25940.0` Dies bedeutet also Major release 13 minor release 1 build number 25940 Revision 0
 
-Es kann auch wie [im Beispiel]() direkt eine Versionsnummer angegeben werden. Dies ist auch die Nummer die in der Ausgabe zu finden ist, wenn man den Befehl inspect auf einen Docker Image anwendet. `docker inspect <Image>`
+Es kann auch wie [im Beispiel](https://github.com/BS-Concepts/Docker/wiki/Ablauf-an-einem-Beispiel) direkt eine Versionsnummer angegeben werden. Dies ist auch die Nummer die in der Ausgabe zu finden ist, wenn man den Befehl inspect auf einen Docker Image anwendet. `docker inspect <Image>`
 
 Weitere Informationen gibt es in folgendem [Blog](https://blogs.msdn.microsoft.com/freddyk/2018/12/05/business-central-build-numbers/)
